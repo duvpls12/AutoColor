@@ -1,0 +1,36 @@
+{
+  "name": "Traditional Warm",
+  "description": "Warm, inviting tones for traditional homes",
+  "category": "real_estate",
+  "settings": {
+    "contrast": 1.08,
+    "brightness": 0.0,
+    "exposure_compensation": 0.0,
+    "saturation": 1.05,
+    "vibrance": 1.02,
+    "warmth": 0.1,
+    "tint": 0.0,
+    "target_black_ire": 6.0,
+    "target_white_ire": 90.0,
+    "target_mid_ire": 48.0,
+    "window_pull_strength": 0.7,
+    "window_feather": 0.35,
+    "highlight_recovery": 0.5,
+    "skin_protection_enabled": true,
+    "skin_protection_strength": 0.85,
+    "mixed_lighting_correction": true,
+    "mixed_lighting_strength": 0.65,
+    "shadow_lift": 0.03,
+    "highlight_rolloff": 0.0,
+    "red_gain": 1.02,
+    "green_gain": 1.0,
+    "blue_gain": 0.98,
+    "output_color_space": "rec709",
+    "apply_gamma_correction": true
+  },
+  "metadata": {
+    "author": "RealGrade Pro",
+    "version": "1.0",
+    "use_case": "Colonial homes, craftsman style, wood-heavy interiors"
+  }
+}

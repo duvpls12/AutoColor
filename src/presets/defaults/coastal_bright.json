@@ -1,0 +1,36 @@
+{
+  "name": "Coastal Bright",
+  "description": "Bright, airy feel for coastal and beachfront properties",
+  "category": "real_estate",
+  "settings": {
+    "contrast": 1.02,
+    "brightness": 0.05,
+    "exposure_compensation": 0.0,
+    "saturation": 0.95,
+    "vibrance": 1.05,
+    "warmth": -0.08,
+    "tint": 0.0,
+    "target_black_ire": 8.0,
+    "target_white_ire": 95.0,
+    "target_mid_ire": 55.0,
+    "window_pull_strength": 0.6,
+    "window_feather": 0.4,
+    "highlight_recovery": 0.4,
+    "skin_protection_enabled": true,
+    "skin_protection_strength": 0.75,
+    "mixed_lighting_correction": true,
+    "mixed_lighting_strength": 0.5,
+    "shadow_lift": 0.05,
+    "highlight_rolloff": 0.02,
+    "red_gain": 1.0,
+    "green_gain": 1.0,
+    "blue_gain": 1.02,
+    "output_color_space": "rec709",
+    "apply_gamma_correction": true
+  },
+  "metadata": {
+    "author": "RealGrade Pro",
+    "version": "1.0",
+    "use_case": "Beach houses, waterfront properties, bright open spaces"
+  }
+}

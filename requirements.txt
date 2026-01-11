@@ -1,0 +1,34 @@
+# RealGrade Pro - Dependencies
+# Automatic Color Grading for Real Estate Media
+
+# Core Processing
+av>=12.0.0                    # Video I/O (FFmpeg bindings)
+numpy>=1.26.0                 # Numerical operations
+opencv-python>=4.9.0          # Image processing
+colour-science>=0.4.4         # Professional color science
+scipy>=1.12.0                 # Scientific computing
+
+# GPU Acceleration (optional but recommended)
+# cupy-cuda12x>=13.0.0        # CUDA GPU acceleration (uncomment if CUDA available)
+
+# UI Framework
+PySide6>=6.6.0                # Qt6 for desktop UI
+
+# NLE Integration
+opentimelineio>=0.16.0        # Timeline import/export
+
+# Utilities
+pymediainfo>=6.1.0            # Media metadata extraction
+pillow>=10.2.0                # Image handling
+watchdog>=4.0.0               # File system monitoring
+
+# ML Features (Phase 2 - optional)
+# torch>=2.2.0                # PyTorch for ML models
+# torchvision>=0.17.0         # Vision models
+# ultralytics>=8.1.0          # YOLO for object detection
+
+# Development dependencies
+pytest>=8.0.0                 # Testing framework
+pytest-cov>=4.1.0             # Coverage reporting
+black>=24.0.0                 # Code formatting
+mypy>=1.8.0                   # Type checking

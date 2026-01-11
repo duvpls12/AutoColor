@@ -1,0 +1,36 @@
+{
+  "name": "Luxury Modern",
+  "description": "Clean, neutral tones for contemporary properties",
+  "category": "real_estate",
+  "settings": {
+    "contrast": 1.05,
+    "brightness": 0.0,
+    "exposure_compensation": 0.0,
+    "saturation": 0.92,
+    "vibrance": 1.0,
+    "warmth": -0.05,
+    "tint": 0.0,
+    "target_black_ire": 5.0,
+    "target_white_ire": 92.0,
+    "target_mid_ire": 50.0,
+    "window_pull_strength": 0.8,
+    "window_feather": 0.3,
+    "highlight_recovery": 0.6,
+    "skin_protection_enabled": true,
+    "skin_protection_strength": 0.8,
+    "mixed_lighting_correction": true,
+    "mixed_lighting_strength": 0.6,
+    "shadow_lift": 0.02,
+    "highlight_rolloff": 0.0,
+    "red_gain": 1.0,
+    "green_gain": 1.0,
+    "blue_gain": 1.0,
+    "output_color_space": "rec709",
+    "apply_gamma_correction": true
+  },
+  "metadata": {
+    "author": "RealGrade Pro",
+    "version": "1.0",
+    "use_case": "Contemporary homes, modern architecture, minimalist interiors"
+  }
+}

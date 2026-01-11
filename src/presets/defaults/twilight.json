@@ -1,0 +1,36 @@
+{
+  "name": "Twilight",
+  "description": "Optimized for twilight and dusk photography",
+  "category": "real_estate",
+  "settings": {
+    "contrast": 1.12,
+    "brightness": 0.0,
+    "exposure_compensation": 0.0,
+    "saturation": 1.1,
+    "vibrance": 1.08,
+    "warmth": 0.15,
+    "tint": 0.0,
+    "target_black_ire": 3.0,
+    "target_white_ire": 88.0,
+    "target_mid_ire": 45.0,
+    "window_pull_strength": 0.9,
+    "window_feather": 0.25,
+    "highlight_recovery": 0.7,
+    "skin_protection_enabled": true,
+    "skin_protection_strength": 0.8,
+    "mixed_lighting_correction": true,
+    "mixed_lighting_strength": 0.8,
+    "shadow_lift": -0.02,
+    "highlight_rolloff": 0.0,
+    "red_gain": 1.03,
+    "green_gain": 1.0,
+    "blue_gain": 0.95,
+    "output_color_space": "rec709",
+    "apply_gamma_correction": true
+  },
+  "metadata": {
+    "author": "RealGrade Pro",
+    "version": "1.0",
+    "use_case": "Twilight shots, dusk exteriors, evening interior-lit scenes"
+  }
+}

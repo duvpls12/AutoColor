@@ -1,0 +1,36 @@
+{
+  "name": "Commercial Neutral",
+  "description": "Professional, neutral look for commercial spaces",
+  "category": "real_estate",
+  "settings": {
+    "contrast": 1.06,
+    "brightness": 0.0,
+    "exposure_compensation": 0.0,
+    "saturation": 0.88,
+    "vibrance": 0.95,
+    "warmth": 0.0,
+    "tint": 0.0,
+    "target_black_ire": 4.0,
+    "target_white_ire": 92.0,
+    "target_mid_ire": 50.0,
+    "window_pull_strength": 0.75,
+    "window_feather": 0.3,
+    "highlight_recovery": 0.55,
+    "skin_protection_enabled": true,
+    "skin_protection_strength": 0.7,
+    "mixed_lighting_correction": true,
+    "mixed_lighting_strength": 0.7,
+    "shadow_lift": 0.01,
+    "highlight_rolloff": 0.0,
+    "red_gain": 1.0,
+    "green_gain": 1.0,
+    "blue_gain": 1.0,
+    "output_color_space": "rec709",
+    "apply_gamma_correction": true
+  },
+  "metadata": {
+    "author": "RealGrade Pro",
+    "version": "1.0",
+    "use_case": "Office spaces, retail, industrial properties, warehouses"
+  }
+}
