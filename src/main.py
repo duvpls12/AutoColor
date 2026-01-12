@@ -12,7 +12,7 @@ from .core import (
     VideoProcessor,
     ColorPipeline,
     detect_log_format,
-    generate_lut,
+    generate_lut_from_pipeline,
     save_cube_lut,
 )
 from .presets import PresetManager, Preset
@@ -191,10 +191,7 @@ class RealGradePro:
         pipeline: ColorPipeline
     ) -> None:
         """Generate a LUT file based on the processing applied."""
-        lut = generate_lut(
-            lambda rgb: pipeline._apply_corrections(rgb),
-            size=33
-        )
+        lut = generate_lut_from_pipeline(pipeline, size=33)
         save_cube_lut(lut, lut_path, title=f"RealGrade - {input_path.stem}")
 
     def list_presets(self) -> List[Preset]:
